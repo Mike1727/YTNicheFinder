@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T01:01:54Z",
+ "generated_at": "2026-11-30T01:01:57Z",
  "quota": {
-  "day": "2026-11-28",
-  "used": 3571,
+  "day": "2026-11-29",
+  "used": 3264,
   "budget": 9000
  },
  "pending": 0,
@@ -3289,6 +3289,134 @@
    ]
   },
   {
+   "channel_id": "UCgQAEMUBl5vA1sZPTP3c4ww",
+   "channel_title": "Billionham Palace",
+   "channel_created": "2026-10-24",
+   "channel_age_days": 36,
+   "subs": 2860,
+   "found_at": "2026-11-30T01:00:48Z",
+   "validated_at": "2026-11-30T01:01:48Z",
+   "niche": "What Happened To The Grand Tour Millions… Three Men, Three Very Different Endings",
+   "path": [],
+   "queries": [
+    "billionham palace",
+    "top gear presenters",
+    "inside empire ended"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "qF6NMupaJ9s",
+    "title": "Inside Richard Hammond's 30 Million Pound Empire... It All Collapsed In 2026",
+    "views": 192100
+   },
+   "ratio": 67.2,
+   "channel_stats": {
+    "videos": 16,
+    "median_views": 61857,
+    "hits": 9
+   },
+   "market": {
+    "n_videos": 35,
+    "n_channels": 26,
+    "max_subs": 20300000,
+    "median_subs": 26350,
+    "big_channels": 8,
+    "top_views": 3022005,
+    "demand_videos": 22,
+    "demand_channels": 16,
+    "young_hits": 2
+   },
+   "status": "fail",
+   "reasons": [
+    "Есть канал с 20 300 000 подписчиков"
+   ],
+   "notes": [],
+   "score": 360,
+   "competitors": [
+    {
+     "id": "UCpxZJPvzrPdYRdky1l8CmOw",
+     "title": "Off Script Documentaries",
+     "subs": 11900,
+     "age_days": 1039,
+     "videos": 1,
+     "best_views": 3022005,
+     "best_title": "Inside Taylor Sheridan’s MASSIVE Texas Empire… He BOUGHT A Ranch Almost Twice The Size Of Chicago",
+     "best_id": "f3zwMNSHaVk"
+    },
+    {
+     "id": "UCh8Bct7Nv7VJJ-FnlXDzrsQ",
+     "title": "16BarsDeep",
+     "subs": 27900,
+     "age_days": 319,
+     "videos": 1,
+     "best_views": 2367223,
+     "best_title": "Inside BigXthaPlug's MASSIVE Texas Empire… He's Building His Own City",
+     "best_id": "C3pzwHOqgo0"
+    },
+    {
+     "id": "UCT4hFq01krOatjiSG7z3iag",
+     "title": "High Performance",
+     "subs": 841000,
+     "age_days": 2413,
+     "videos": 1,
+     "best_views": 1836288,
+     "best_title": "Top Gear Boss On Clarkson's Sacking, Schumacher & BBC Exit",
+     "best_id": "yy7_aymLSIo"
+    },
+    {
+     "id": "UCx1f7FpURdBXUUICCVQgVEA",
+     "title": "Top Rare",
+     "subs": 7240,
+     "age_days": 2496,
+     "videos": 1,
+     "best_views": 1080817,
+     "best_title": "Top Gear Ground Force - 24th March 2008",
+     "best_id": "Lu75AfkSkPg"
+    },
+    {
+     "id": "UC3_qYh4foNgVXI7NzcuxlCA",
+     "title": "Matthew Cox | Inside True Crime",
+     "subs": 1320000,
+     "age_days": 2874,
+     "videos": 1,
+     "best_views": 916368,
+     "best_title": "Luxury Escort Builds Dark Web Empire",
+     "best_id": "cl5clRgwR0M"
+    },
+    {
+     "id": "UCgQAEMUBl5vA1sZPTP3c4ww",
+     "title": "Billionham Palace",
+     "subs": 2860,
+     "age_days": 36,
+     "videos": 9,
+     "best_views": 586650,
+     "best_title": "What Happened To The Grand Tour Millions… Three Men, Three Very Different Endings",
+     "best_id": "NpNCEsORBP0"
+    },
+    {
+     "id": "UC3fOzMSxcmCXZLmAM9vy1IQ",
+     "title": "War Stories",
+     "subs": 1370000,
+     "age_days": 2313,
+     "videos": 1,
+     "best_views": 511123,
+     "best_title": "The 9-Day War That Ended The British Empire",
+     "best_id": "QtRutKV4M1M"
+    },
+    {
+     "id": "UCLi_eTb3Gcj_1GZdgbzni_Q",
+     "title": "His Last Address",
+     "subs": 3520,
+     "age_days": 2979,
+     "videos": 1,
+     "best_views": 380168,
+     "best_title": "Inside Dale Earnhardt Jr.'s MASSIVE 300-Acre Empire… His Father Left Everything To His Stepmother",
+     "best_id": "mj5qGGxiIGE"
+    }
+   ]
+  },
+  {
    "channel_id": "UC3b0OGosZWLtCFFMpdzERpw",
    "channel_title": "Forgotten Costume Jewelry",
    "channel_created": "2026-09-21",
@@ -4706,6 +4834,134 @@
    ]
   },
   {
+   "channel_id": "UC0OncFiaVHvkMLHXSOJhH7A",
+   "channel_title": "جوهر الرواقية",
+   "channel_created": "2026-10-27",
+   "channel_age_days": 33,
+   "subs": 1150,
+   "found_at": "2026-11-30T01:01:07Z",
+   "validated_at": "2026-11-30T01:01:57Z",
+   "niche": "10 دروس رواقية ستجعلك قويًا ذهنيًا وثابتًا لا يتزعزع | الفلسفة الرواقية",
+   "path": [],
+   "queries": [
+    "تطوير الذات",
+    "الفلسفة الرواقية",
+    "الرواقية الفلسفة كيف"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "m5BzfefcGAk",
+    "title": "10 دروس رواقية ستجعلك قويًا ذهنيًا وثابتًا لا يتزعزع | الفلسفة الرواقية",
+    "views": 55993
+   },
+   "ratio": 48.7,
+   "channel_stats": {
+    "videos": 9,
+    "median_views": 2113,
+    "hits": 2
+   },
+   "market": {
+    "n_videos": 91,
+    "n_channels": 39,
+    "max_subs": 897000,
+    "median_subs": 37000,
+    "big_channels": 9,
+    "top_views": 4710495,
+    "demand_videos": 28,
+    "demand_channels": 22,
+    "young_hits": 3
+   },
+   "status": "fail",
+   "reasons": [
+    "Каналов в нише 39, лимит 30"
+   ],
+   "notes": [],
+   "score": 160,
+   "competitors": [
+    {
+     "id": "UC8ZLsdX6WDc16btTPEje9uQ",
+     "title": "Glow Up",
+     "subs": 111000,
+     "age_days": 360,
+     "videos": 1,
+     "best_views": 4710495,
+     "best_title": "كيف تكون الأنثى أنثى؟  | بودكاست GLOW UP",
+     "best_id": "3QN0F5E-DUw"
+    },
+    {
+     "id": "UCORGOTsIcrnPa66XpHAa1PA",
+     "title": "بودكاست وعي",
+     "subs": 125000,
+     "age_days": 942,
+     "videos": 1,
+     "best_views": 1255717,
+     "best_title": "أسرار الكاريزما والهيبة للبنات: إزاي تكوني بنت ثقيلة؟ | بودكاست وعي",
+     "best_id": "tKFtuFIICgU"
+    },
+    {
+     "id": "UCMtg2MydA1Wsx9iB7iVpl8Q",
+     "title": "طور ذاتك ",
+     "subs": 146000,
+     "age_days": 616,
+     "videos": 3,
+     "best_views": 1159038,
+     "best_title": "تطوير الذات بدون تشتت!!!(ياسر الحزيمي)..",
+     "best_id": "rHokT2KpVB0"
+    },
+    {
+     "id": "UCj_F_naU5C1pD-Mqrb3J9Ng",
+     "title": "Athar _ أثـر",
+     "subs": 12200,
+     "age_days": 77,
+     "videos": 4,
+     "best_views": 1094391,
+     "best_title": "كيف تتغير وتبدأ حياة جديدة؟  خطوات عملية لتغيير حياتك وبناء نفسك من جديد | ياسر الحزيمي",
+     "best_id": "bCUUOBCjqO4"
+    },
+    {
+     "id": "UC76dYczQFgXf5sd0BZZcJAg",
+     "title": "The Baraa",
+     "subs": 94100,
+     "age_days": 4555,
+     "videos": 1,
+     "best_views": 634068,
+     "best_title": "غيري نفسك لدرجة الناس ما عاد تعرفك | Become Unrecognizable",
+     "best_id": "qYh6Xo1bC98"
+    },
+    {
+     "id": "UC1C3nEPQ97wUVbhCZi9nkyw",
+     "title": " هابلثي - Happlthy",
+     "subs": 19100,
+     "age_days": 555,
+     "videos": 1,
+     "best_views": 530130,
+     "best_title": "كيف تتحول إلى أفضل نسخة من نفسك وتطلق أقصى إمكاناتك؟ - David Goggins",
+     "best_id": "VqGYiDJ_z74"
+    },
+    {
+     "id": "UCMm_5Njco5I-JYrLlCqmE8A",
+     "title": "ذو صِلَة",
+     "subs": 39300,
+     "age_days": 934,
+     "videos": 1,
+     "best_views": 406317,
+     "best_title": "كيف تكتسب الثقة بالنفس؟ | ما هو السر الحقيقي للنجاح؟ مع صلاح أبو المجد",
+     "best_id": "DLLDn_f7eVA"
+    },
+    {
+     "id": "UCT-7Dej_1e1HRRpOmrFIgUA",
+     "title": "مقروء",
+     "subs": 33700,
+     "age_days": 301,
+     "videos": 1,
+     "best_views": 355165,
+     "best_title": "كن قويًا ذهنيًا — درب عقلك على التغلب على أي شيء (كتاب صوتي)",
+     "best_id": "Pze2NgVh7R8"
+    }
+   ]
+  },
+  {
    "channel_id": "UC8agTrUkdvwma6cYk9mBd8A",
    "channel_title": "Last Grill",
    "channel_created": "2026-09-01",
@@ -5604,6 +5860,135 @@
      "best_views": 3484100,
      "best_title": "The Lost Civilization Hidden Inside the Amazon Jungle | Full Documentary",
      "best_id": "wMNSqFBFjsQ"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCeagmIWmkpdLQ8uw1qCArow",
+   "channel_title": "The Vegas Fallout",
+   "channel_created": "2026-10-26",
+   "channel_age_days": 34,
+   "subs": 1020,
+   "found_at": "2026-11-30T01:00:48Z",
+   "validated_at": "2026-11-30T01:01:30Z",
+   "niche": "The MGM COLLAPSE Has BEGUN — Employees Reveal Why Las Vegas Is EMPTYING Out",
+   "path": [],
+   "queries": [
+    "the vegas fallout",
+    "las vegas casino closures",
+    "vegas las billion"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "K5P1UOQ5KoY",
+    "title": "The MGM COLLAPSE Has BEGUN — Employees Reveal Why Las Vegas Is EMPTYING Out",
+    "views": 521967
+   },
+   "ratio": 511.7,
+   "channel_stats": {
+    "videos": 21,
+    "median_views": 6239,
+    "hits": 5
+   },
+   "market": {
+    "n_videos": 94,
+    "n_channels": 63,
+    "max_subs": 8670000,
+    "median_subs": 10100,
+    "big_channels": 18,
+    "top_views": 2200583,
+    "demand_videos": 50,
+    "demand_channels": 36,
+    "young_hits": 3
+   },
+   "status": "fail",
+   "reasons": [
+    "Каналов в нише 63, лимит 30",
+    "Есть канал с 8 670 000 подписчиков"
+   ],
+   "notes": [],
+   "score": 136,
+   "competitors": [
+    {
+     "id": "UCNQQmSan5PtyF94KvzAiHYg",
+     "title": "U.S Peak",
+     "subs": 8090,
+     "age_days": 411,
+     "videos": 2,
+     "best_views": 2200583,
+     "best_title": "5 Vegas Casinos That Will CLOSE Next: Which Casino DIES First?",
+     "best_id": "pyMaeLSQPUQ"
+    },
+    {
+     "id": "UCUqLwBXfSeA4auWIX1ZLZJw",
+     "title": "The Grim Kleaper",
+     "subs": 649000,
+     "age_days": 2376,
+     "videos": 1,
+     "best_views": 1098072,
+     "best_title": "Fallout NV but EVERYTHING Fires Nukes",
+     "best_id": "_89JpNIyCC0"
+    },
+    {
+     "id": "UCNvzD7Z-g64bPXxGzaQaa4g",
+     "title": "gameranx",
+     "subs": 8670000,
+     "age_days": 5347,
+     "videos": 1,
+     "best_views": 874538,
+     "best_title": "Fallout New Vegas in 2025 is A COMPLETELY DIFFERENT GAME",
+     "best_id": "mk9uN5O4mUg"
+    },
+    {
+     "id": "UCuDlTx7uSN_BkDHhLTaJ-UQ",
+     "title": "Nerbit",
+     "subs": 510000,
+     "age_days": 5959,
+     "videos": 1,
+     "best_views": 764252,
+     "best_title": "Can You Beat Fallout: New Vegas While Easily Distracted?",
+     "best_id": "WqrVw_WrIPQ"
+    },
+    {
+     "id": "UCT4oAX0T0L-gmf0EqjxeBmQ",
+     "title": "Big Builds",
+     "subs": 23300,
+     "age_days": 912,
+     "videos": 1,
+     "best_views": 750111,
+     "best_title": "Inside the $2 Billion Allegiant Stadium Nobody Wants to Pay For",
+     "best_id": "Sdc97IWvK8M"
+    },
+    {
+     "id": "UCfl1loFRgmPmmZmAIcz822g",
+     "title": "Daggz",
+     "subs": 160000,
+     "age_days": 3465,
+     "videos": 1,
+     "best_views": 640305,
+     "best_title": "The Fallout New Vegas Player in Hell",
+     "best_id": "fAf_ewwookI"
+    },
+    {
+     "id": "UC-1qoZ4unqgRHCb9YbrWvUg",
+     "title": "NikoLaggs",
+     "subs": 14700,
+     "age_days": 714,
+     "videos": 1,
+     "best_views": 588054,
+     "best_title": "Can You Beat Fallout New Vegas as Adolf Hitler?",
+     "best_id": "WTeIJHAXgN4"
+    },
+    {
+     "id": "UCeagmIWmkpdLQ8uw1qCArow",
+     "title": "The Vegas Fallout",
+     "subs": 1020,
+     "age_days": 34,
+     "videos": 7,
+     "best_views": 521967,
+     "best_title": "The MGM COLLAPSE Has BEGUN — Employees Reveal Why Las Vegas Is EMPTYING Out",
+     "best_id": "K5P1UOQ5KoY"
     }
    ]
   },
@@ -12336,6 +12721,136 @@
      "best_views": 1659143,
      "best_title": "🎵 Loving in the Quiet – Melodyspot | Emotional Cinematic Ballad 💖 Sad Love Song",
      "best_id": "iaQnTmkQ8no"
+    }
+   ]
+  },
+  {
+   "channel_id": "UClcxcF-fIkfi2Qe1PrXGwvw",
+   "channel_title": " Back Pages",
+   "channel_created": "2026-10-20",
+   "channel_age_days": 40,
+   "subs": 292,
+   "found_at": "2026-11-30T01:00:17Z",
+   "validated_at": "2026-11-30T01:01:38Z",
+   "niche": "Every Real Secret Society Explained in 13 Minutes",
+   "path": [],
+   "queries": [
+    "history explained",
+    "back pages",
+    "every minutes secret"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "xBJMYrVewxI",
+    "title": "Every Real Secret Society Explained in 13 Minutes",
+    "views": 61723
+   },
+   "ratio": 211.4,
+   "channel_stats": {
+    "videos": 15,
+    "median_views": 495,
+    "hits": 1
+   },
+   "market": {
+    "n_videos": 63,
+    "n_channels": 49,
+    "max_subs": 7450000,
+    "median_subs": 142000,
+    "big_channels": 28,
+    "top_views": 11139763,
+    "demand_videos": 56,
+    "demand_channels": 43,
+    "young_hits": 3
+   },
+   "status": "fail",
+   "reasons": [
+    "Каналов в нише 49, лимит 30",
+    "Есть канал с 7 450 000 подписчиков",
+    "Медиана подписчиков 142 000 выше лимита"
+   ],
+   "notes": [],
+   "score": 12,
+   "competitors": [
+    {
+     "id": "UCoZd78hRUdxxsuGiABuHF_A",
+     "title": "Historically",
+     "subs": 1670000,
+     "age_days": 1362,
+     "videos": 2,
+     "best_views": 11139763,
+     "best_title": "The ENTIRE History of ROME [No AI]",
+     "best_id": "EHLI2WZUtXs"
+    },
+    {
+     "id": "UC4GYgpgZzfMhYr9y6rs5O6Q",
+     "title": "Trust Me Bro",
+     "subs": 1450000,
+     "age_days": 1134,
+     "videos": 2,
+     "best_views": 4091789,
+     "best_title": "Every War Crime Explained",
+     "best_id": "P2wXrniiSa4"
+    },
+    {
+     "id": "UCD9KJmNev9AsKfgelKy5IHg",
+     "title": "Blue Tundra",
+     "subs": 29800,
+     "age_days": 121,
+     "videos": 1,
+     "best_views": 3459548,
+     "best_title": "This Movie Hooks You From the Very First Minutes! A Secret Life | Drama Thriller Crime",
+     "best_id": "mNX5ET3ZSZ8"
+    },
+    {
+     "id": "UCrFfcsFcqaK-wsZoDy3gGkw",
+     "title": "History with Dave",
+     "subs": 87900,
+     "age_days": 547,
+     "videos": 1,
+     "best_views": 3145664,
+     "best_title": "The ENTIRE History of Medieval Europe (NO AI)",
+     "best_id": "kVEldvGXg4w"
+    },
+    {
+     "id": "UCzGOgrMVgeDJdQgjhijmSnQ",
+     "title": "Fun History",
+     "subs": 128000,
+     "age_days": 811,
+     "videos": 1,
+     "best_views": 2926478,
+     "best_title": "The History of the World in 20 Minutes",
+     "best_id": "KnviRvdmFTc"
+    },
+    {
+     "id": "UCm1yxl_4qMbStLHpHQu6xWg",
+     "title": "Unknown Frequencies",
+     "subs": 97700,
+     "age_days": 764,
+     "videos": 4,
+     "best_views": 2487778,
+     "best_title": "The ENTIRE History of WW2 Explained",
+     "best_id": "Nlu6Fe-vbYQ"
+    },
+    {
+     "id": "UC0L1suV8pVgO4pCAIBNGx5w",
+     "title": "60 Minutes Australia",
+     "subs": 6770000,
+     "age_days": 5072,
+     "videos": 2,
+     "best_views": 2450622,
+     "best_title": "WORLD EXCLUSIVE: Michael Jackson's \"Secret Family\" Breaks 25-Year Silence | 60 Minutes Australia",
+     "best_id": "Db_zFNmr4qc"
+    },
+    {
+     "id": "UCmJf6_W7W-Q7rTd5skVEgqA",
+     "title": "NORTH 02",
+     "subs": 774000,
+     "age_days": 3035,
+     "videos": 2,
+     "best_views": 2206589,
+     "best_title": "The Human Evolution Iceberg Explained",
+     "best_id": "ttNB5QMOunk"
     }
    ]
   },
