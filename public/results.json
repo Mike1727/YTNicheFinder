@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T01:01:57Z",
+ "generated_at": "2026-12-01T01:01:45Z",
  "quota": {
-  "day": "2026-11-29",
-  "used": 3264,
+  "day": "2026-11-30",
+  "used": 2959,
   "budget": 9000
  },
  "pending": 0,
@@ -6118,6 +6118,135 @@
      "best_views": 756167,
      "best_title": "I FINALLY Cut Granite with my Ancient Egyptian Drill",
      "best_id": "dNGHIE5_TFY"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC6tEkgdfSRFDOsVuNgObmxQ",
+   "channel_title": "Black & White Files",
+   "channel_created": "2026-10-23",
+   "channel_age_days": 38,
+   "subs": 1080,
+   "found_at": "2026-12-01T01:00:35Z",
+   "validated_at": "2026-12-01T01:01:24Z",
+   "niche": "Cheater Ex-Wife Killed Husband & Was Unaware She Was About To Be Arrested",
+   "path": [],
+   "queries": [
+    "red file",
+    "unsolved mysteries",
+    "she killed arrested"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "FJN7A8ldmho",
+    "title": "Cheater Ex-Wife Killed Husband & Was Unaware She Was About To Be Arrested",
+    "views": 744269
+   },
+   "ratio": 689.1,
+   "channel_stats": {
+    "videos": 4,
+    "median_views": 26617,
+    "hits": 1
+   },
+   "market": {
+    "n_videos": 90,
+    "n_channels": 44,
+    "max_subs": 15600000,
+    "median_subs": 21500,
+    "big_channels": 17,
+    "top_views": 16342853,
+    "demand_videos": 48,
+    "demand_channels": 21,
+    "young_hits": 0
+   },
+   "status": "fail",
+   "reasons": [
+    "Каналов в нише 44, лимит 30",
+    "Есть канал с 15 600 000 подписчиков"
+   ],
+   "notes": [],
+   "score": 122,
+   "competitors": [
+    {
+     "id": "UCNpjH9MosivtBOa45Hbu39g",
+     "title": "Red File",
+     "subs": 126000,
+     "age_days": 278,
+     "videos": 13,
+     "best_views": 16342853,
+     "best_title": "“Friendly” Cop Has No Idea Police Already Matched Her DNA After 23 Years",
+     "best_id": "rJYy0pHZDxA"
+    },
+    {
+     "id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+     "title": "HISTORY",
+     "subs": 15600000,
+     "age_days": 7400,
+     "videos": 1,
+     "best_views": 8316544,
+     "best_title": "Greatest Unsolved Mysteries Ever | Mysteries Unearthed with Danny Trejo",
+     "best_id": "DgPEBq4Ke8g"
+    },
+    {
+     "id": "UC5w9XTUkDCmAQ1BKC8tAh-A",
+     "title": "Red Thread Interrogations",
+     "subs": 450000,
+     "age_days": 1438,
+     "videos": 1,
+     "best_views": 2884726,
+     "best_title": "Mom Had No Idea Her 16-Year-Old Son Is A Killer",
+     "best_id": "hJw2t5qX-20"
+    },
+    {
+     "id": "UCircJf-FlToBNjuy9xG-i5A",
+     "title": "Watcher",
+     "subs": 3090000,
+     "age_days": 2792,
+     "videos": 1,
+     "best_views": 1828840,
+     "best_title": "He Saw Himself On Unsolved Mysteries",
+     "best_id": "Wg8ayiM3QRg"
+    },
+    {
+     "id": "UC1Ts1y5XprQQc8ZgNRRL9oQ",
+     "title": "Final Trace",
+     "subs": 13100,
+     "age_days": 383,
+     "videos": 1,
+     "best_views": 1344888,
+     "best_title": "Killer Priest Has No Idea He's Getting Arrested For Double Murder",
+     "best_id": "xyo1KStYAhs"
+    },
+    {
+     "id": "UCt3JiNkefsfbA2N4SgEkoiQ",
+     "title": "Visual Venture",
+     "subs": 2060000,
+     "age_days": 1996,
+     "videos": 1,
+     "best_views": 1079612,
+     "best_title": "Disturbing Mysteries STILL Unsolved Today",
+     "best_id": "b-0UOTPsuD8"
+    },
+    {
+     "id": "UCZqJKUTmgB-cffFSzL3ENJA",
+     "title": "Brofessor Stein",
+     "subs": 395000,
+     "age_days": 1002,
+     "videos": 1,
+     "best_views": 1054975,
+     "best_title": "History's Biggest Unsolved Mysteries Science Still Can't Explain",
+     "best_id": "O6Ibt7nPKQI"
+    },
+    {
+     "id": "UCicVSNyM7PMXEzdoAsTB02w",
+     "title": "Chat History",
+     "subs": 1150000,
+     "age_days": 1603,
+     "videos": 1,
+     "best_views": 968373,
+     "best_title": "History's Most Disturbing Unsolved Mysteries [NO AI]",
+     "best_id": "UbQJVsJ-Cmk"
     }
    ]
   },
@@ -15325,6 +15454,136 @@
    ]
   },
   {
+   "channel_id": "UCTAJo_cMFgnfARXKCoo_5Fw",
+   "channel_title": "Economic Apocalypse",
+   "channel_created": "2026-11-29",
+   "channel_age_days": 1,
+   "subs": 252,
+   "found_at": "2026-12-01T01:01:14Z",
+   "validated_at": "2026-12-01T01:01:36Z",
+   "niche": "9 Lessons from the Great Depression That Still Apply Today",
+   "path": [],
+   "queries": [
+    "stock market crash",
+    "economic collapse",
+    "depression still great"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "qh1RyvGKYQ0",
+    "title": "9 Lessons from the Great Depression That Still Apply Today",
+    "views": 54192
+   },
+   "ratio": 215.0,
+   "channel_stats": {
+    "videos": 3,
+    "median_views": 16438,
+    "hits": 1
+   },
+   "market": {
+    "n_videos": 97,
+    "n_channels": 73,
+    "max_subs": 6780000,
+    "median_subs": 148000,
+    "big_channels": 43,
+    "top_views": 1290447,
+    "demand_videos": 64,
+    "demand_channels": 46,
+    "young_hits": 3
+   },
+   "status": "fail",
+   "reasons": [
+    "Каналов в нише 73, лимит 30",
+    "Есть канал с 6 780 000 подписчиков",
+    "Медиана подписчиков 148 000 выше лимита"
+   ],
+   "notes": [],
+   "score": 5,
+   "competitors": [
+    {
+     "id": "UCvQ4C0f9_OWRf1uyobwqOwA",
+     "title": "BlueJay",
+     "subs": 939000,
+     "age_days": 2927,
+     "videos": 1,
+     "best_views": 1290447,
+     "best_title": "How to Survive the Great Depression",
+     "best_id": "u562ULvVzko"
+    },
+    {
+     "id": "UChy5xzO6JM4v221lU4Z0hpw",
+     "title": "Neal K. Shah",
+     "subs": 621000,
+     "age_days": 1460,
+     "videos": 2,
+     "best_views": 1113628,
+     "best_title": "Nvidia Will Trigger a Massive Stock Market Crash",
+     "best_id": "Kf3wIl7NHlE"
+    },
+    {
+     "id": "UCsfasHJphdMDFkcse5sQ9Uw",
+     "title": "Zac Rios",
+     "subs": 488000,
+     "age_days": 5191,
+     "videos": 2,
+     "best_views": 1005520,
+     "best_title": "Why The Gig Economy Has COLLAPSED in 2026",
+     "best_id": "H2cLT8ewuIk"
+    },
+    {
+     "id": "UCNIoLiHvnuKTKoJuLQUS--A",
+     "title": "Mark Tilbury Economics",
+     "subs": 611000,
+     "age_days": 1913,
+     "videos": 1,
+     "best_views": 821805,
+     "best_title": "How to Prepare for the Upcoming Stock Market Crash",
+     "best_id": "nsNMUef5a4w"
+    },
+    {
+     "id": "UCZ4AMrDcNrfy3X6nsU8-rPg",
+     "title": "Economics Explained",
+     "subs": 2900000,
+     "age_days": 5195,
+     "videos": 1,
+     "best_views": 821106,
+     "best_title": "Every Crisis Everywhere All At Once",
+     "best_id": "pIK8dB5BiHY"
+    },
+    {
+     "id": "UCigUBIf-zt_DA6xyOQtq2WA",
+     "title": "ClearValue Tax",
+     "subs": 2910000,
+     "age_days": 2975,
+     "videos": 1,
+     "best_views": 665092,
+     "best_title": "Stock Market is Falling: Should You Buy Stocks Now?",
+     "best_id": "yWGeLAL9RtQ"
+    },
+    {
+     "id": "UCEAZeUIeJs0IjQiqTCdVSIg",
+     "title": "Yahoo Finance",
+     "subs": 1540000,
+     "age_days": 3076,
+     "videos": 1,
+     "best_views": 551529,
+     "best_title": "Is the AI Trade Headed for a Dot-Com Crash? Dan Niles Weighs In",
+     "best_id": "RT1x8q8ma7I"
+    },
+    {
+     "id": "UC1yBKRuGpC1tSM73A0ZjYjQ",
+     "title": "The Young Turks",
+     "subs": 6780000,
+     "age_days": 7649,
+     "videos": 3,
+     "best_views": 471876,
+     "best_title": "This Could Trigger An Economic Catastrophe",
+     "best_id": "wuDmn9FrpFQ"
+    }
+   ]
+  },
+  {
    "channel_id": "UCbyZZ8RchviKsSqym6D2CbA",
    "channel_title": "Golden Secrets 5B",
    "channel_created": "2026-08-31",
@@ -15581,6 +15840,136 @@
      "best_views": 290660,
      "best_title": "Trying BEST LUCKNOWI FOOD WITH MIRZAPUR'S GUDDU BHAIYA | The Urban Guide",
      "best_id": "62JllFEKNbo"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCe6k02S6thB1_hwZ7f5hDgA",
+   "channel_title": "Insider Monkey Stocks",
+   "channel_created": "2026-10-08",
+   "channel_age_days": 53,
+   "subs": 1630,
+   "found_at": "2026-12-01T01:00:39Z",
+   "validated_at": "2026-12-01T01:01:45Z",
+   "niche": "How Warren Buffett Makes Billions from Dividend Stocks",
+   "path": [],
+   "queries": [
+    "insider monkey",
+    "ai stocks",
+    "stocks buy stock"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "Uc09s4vLi1E",
+    "title": "How Warren Buffett Makes Billions from Dividend Stocks",
+    "views": 87099
+   },
+   "ratio": 53.4,
+   "channel_stats": {
+    "videos": 34,
+    "median_views": 1872,
+    "hits": 1
+   },
+   "market": {
+    "n_videos": 73,
+    "n_channels": 41,
+    "max_subs": 3430000,
+    "median_subs": 375000,
+    "big_channels": 29,
+    "top_views": 665092,
+    "demand_videos": 26,
+    "demand_channels": 19,
+    "young_hits": 0
+   },
+   "status": "fail",
+   "reasons": [
+    "Каналов в нише 41, лимит 30",
+    "Есть канал с 3 430 000 подписчиков",
+    "Медиана подписчиков 375 000 выше лимита"
+   ],
+   "notes": [],
+   "score": 2,
+   "competitors": [
+    {
+     "id": "UCigUBIf-zt_DA6xyOQtq2WA",
+     "title": "ClearValue Tax",
+     "subs": 2910000,
+     "age_days": 2975,
+     "videos": 1,
+     "best_views": 665092,
+     "best_title": "Stock Market is Falling: Should You Buy Stocks Now?",
+     "best_id": "yWGeLAL9RtQ"
+    },
+    {
+     "id": "UCyqlbzLoYtpqDXwRI9Yh5LA",
+     "title": "BWB - Business With Brian",
+     "subs": 459000,
+     "age_days": 1860,
+     "videos": 1,
+     "best_views": 329305,
+     "best_title": "AI Stocks Are on Sale. It Won’t Last",
+     "best_id": "k1xJbNAGmFg"
+    },
+    {
+     "id": "UCr4XXQznhlgfzo4mwOgkF8w",
+     "title": "Investing Simplified - Professor G",
+     "subs": 489000,
+     "age_days": 1941,
+     "videos": 2,
+     "best_views": 285168,
+     "best_title": "🚨 MAJOR Stock Sell-Off Begins.. (My Buy Plan)",
+     "best_id": "XQbtZVu2t1c"
+    },
+    {
+     "id": "UCfCT7SSFEWyG4th9ZmaGYqQ",
+     "title": "Joseph Carlson After Hours",
+     "subs": 266000,
+     "age_days": 3576,
+     "videos": 1,
+     "best_views": 249596,
+     "best_title": "5 Quality Stocks To Buy On A Huge Dip",
+     "best_id": "T3LdlJH2iLE"
+    },
+    {
+     "id": "UC0BGhWsIbV7Dm-lsvhdlMbA",
+     "title": "ZipTrader",
+     "subs": 901000,
+     "age_days": 7213,
+     "videos": 3,
+     "best_views": 246427,
+     "best_title": "5 Stocks To BUY NOW In November 2026",
+     "best_id": "_YNEvJhK0UE"
+    },
+    {
+     "id": "UCp6aBHRM6ZS_kLeC57HV4kg",
+     "title": "TheStreet",
+     "subs": 184000,
+     "age_days": 7293,
+     "videos": 3,
+     "best_views": 229722,
+     "best_title": "The Market Could Fall 10-12% — Stocks To Buy and Sell Now",
+     "best_id": "YzyH0AXor2c"
+    },
+    {
+     "id": "UCD4EOyXKjfDUhCI6jlOZZYQ",
+     "title": "Eli the Computer Guy",
+     "subs": 1140000,
+     "age_days": 6277,
+     "videos": 1,
+     "best_views": 201307,
+     "best_title": "Anthropic AI Stock is CRASHING - OpenAI is DEAD",
+     "best_id": "RHbhBiJKvN0"
+    },
+    {
+     "id": "UCnMn36GT_H0X-w5_ckLtlgQ",
+     "title": "Financial Education",
+     "subs": 955000,
+     "age_days": 3982,
+     "videos": 1,
+     "best_views": 181532,
+     "best_title": "The #1 Stock to Buy Right Now‼️",
+     "best_id": "Q-WF5RdHpgw"
     }
    ]
   },
