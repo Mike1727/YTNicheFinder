@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T01:01:45Z",
+ "generated_at": "2026-12-02T01:01:29Z",
  "quota": {
-  "day": "2026-11-30",
-  "used": 2959,
+  "day": "2026-12-01",
+  "used": 2346,
   "budget": 9000
  },
  "pending": 0,
@@ -3670,6 +3670,135 @@
      "best_views": 34059,
      "best_title": "Climate Risk and YOUR Insurance, WHAT CHANGED ?",
      "best_id": "4aYI8hohYbs"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCkRTzWrPw-TdJG5HMaETyTw",
+   "channel_title": "JUNG MIND",
+   "channel_created": "2026-11-17",
+   "channel_age_days": 14,
+   "subs": 1390,
+   "found_at": "2026-12-02T01:00:29Z",
+   "validated_at": "2026-12-02T01:01:28Z",
+   "niche": "What A Healed Empath Actually Becomes Not What You Think | CARL JUNG",
+   "path": [],
+   "queries": [
+    "jungian psychology",
+    "carl jung",
+    "jung carl empath"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "eA3INqVBFxE",
+    "title": "What A Healed Empath Actually Becomes Not What You Think | CARL JUNG",
+    "views": 124347
+   },
+   "ratio": 89.5,
+   "channel_stats": {
+    "videos": 9,
+    "median_views": 3167,
+    "hits": 2
+   },
+   "market": {
+    "n_videos": 94,
+    "n_channels": 40,
+    "max_subs": 3520000,
+    "median_subs": 15400,
+    "big_channels": 9,
+    "top_views": 3101941,
+    "demand_videos": 64,
+    "demand_channels": 30,
+    "young_hits": 8
+   },
+   "status": "fail",
+   "reasons": [
+    "Каналов в нише 40, лимит 30",
+    "Есть канал с 3 520 000 подписчиков"
+   ],
+   "notes": [],
+   "score": 322,
+   "competitors": [
+    {
+     "id": "UCWEfgEJg-R-BfDmZCOKzg4Q",
+     "title": "Jung Thoughts",
+     "subs": 160000,
+     "age_days": 707,
+     "videos": 8,
+     "best_views": 3101941,
+     "best_title": "The Day You Stop Romanticizing People — Carl Jung",
+     "best_id": "GrdWK-0USDM"
+    },
+    {
+     "id": "UC_Va1Tw57wytmNhvEIkyU3g",
+     "title": "Carl Jung Philosophy",
+     "subs": 108000,
+     "age_days": 272,
+     "videos": 9,
+     "best_views": 1572851,
+     "best_title": "Talk to Yourself Like This and Your Life Will Change | Carl Jung",
+     "best_id": "OgKXo0Bc8k8"
+    },
+    {
+     "id": "UCh1XNuKWxHuE2xB7EpmMYZg",
+     "title": "Jung at Night",
+     "subs": 69900,
+     "age_days": 338,
+     "videos": 5,
+     "best_views": 1434825,
+     "best_title": "When Someone Lives Too Much in Your Mind | Carl Jung's Psychology",
+     "best_id": "4I-BSaA4u9Q"
+    },
+    {
+     "id": "UC4penoXvTD73bQwLvWPcPqQ",
+     "title": "The Shadow Work",
+     "subs": 284000,
+     "age_days": 1064,
+     "videos": 13,
+     "best_views": 1365062,
+     "best_title": "Don’t Force Anything, Let God Guide You – Carl Jung",
+     "best_id": "9_qtgvoGJuQ"
+    },
+    {
+     "id": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+     "title": "Pursuit of Wonder",
+     "subs": 3520000,
+     "age_days": 3578,
+     "videos": 1,
+     "best_views": 1316561,
+     "best_title": "Synchronicity: Carl Jung’s Most Disturbing Theory About Reality",
+     "best_id": "hgzOsvrbYU8"
+    },
+    {
+     "id": "UCJcy-r8sFAzjtCx94RwNRxQ",
+     "title": "The Oracle Within ",
+     "subs": 81400,
+     "age_days": 463,
+     "videos": 1,
+     "best_views": 933105,
+     "best_title": "Carl Jung's 5 Pillars for a Happy Old Age",
+     "best_id": "Z40IjUaUJzI"
+    },
+    {
+     "id": "UCltRx-6CX1EAxmNbs4JedmA",
+     "title": "COSMIC THREADS",
+     "subs": 16400,
+     "age_days": 486,
+     "videos": 1,
+     "best_views": 808903,
+     "best_title": "IF TWO PEOPLE ARE DESTINED TO BE TOGETHER, THIS ONE THING ALWAYS HAPPENS | CARL JUNG",
+     "best_id": "TgFFlO20CY8"
+    },
+    {
+     "id": "UCaZos1SLUNxkuLNpP_lTRxg",
+     "title": "Deep Psyche",
+     "subs": 84300,
+     "age_days": 632,
+     "videos": 2,
+     "best_views": 796055,
+     "best_title": "These Four Pillars of Carl Jung Will Make Old Age Happy | Philosophy & Psychology",
+     "best_id": "4UJ3jzEKYSM"
     }
    ]
   },
