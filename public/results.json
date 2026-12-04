@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T01:01:07Z",
+ "generated_at": "2026-12-04T01:01:33Z",
  "quota": {
-  "day": "2026-12-02",
-  "used": 2040,
+  "day": "2026-12-03",
+  "used": 2959,
   "budget": 9000
  },
  "pending": 0,
@@ -2000,6 +2000,135 @@
    ]
   },
   {
+   "channel_id": "UCCo7obLg8SRmf9YAbudf6NQ",
+   "channel_title": "Professor Momento",
+   "channel_created": "2026-10-16",
+   "channel_age_days": 48,
+   "subs": 7130,
+   "found_at": "2026-12-04T01:00:30Z",
+   "validated_at": "2026-12-04T01:01:16Z",
+   "niche": "Archäologen fanden 41 Wikinger – und merkten sofort: Hier stimmt etwas nicht",
+   "path": [],
+   "queries": [
+    "mittelalter doku",
+    "leben im mittelalter",
+    "die des der"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "HHoXmLpQiTs",
+    "title": "Archäologen fanden 41 Wikinger – und merkten sofort: Hier stimmt etwas nicht",
+    "views": 1233698
+   },
+   "ratio": 173.0,
+   "channel_stats": {
+    "videos": 13,
+    "median_views": 43409,
+    "hits": 6
+   },
+   "market": {
+    "n_videos": 71,
+    "n_channels": 45,
+    "max_subs": 2780000,
+    "median_subs": 2890,
+    "big_channels": 7,
+    "top_views": 2200022,
+    "demand_videos": 30,
+    "demand_channels": 23,
+    "young_hits": 4
+   },
+   "status": "fail",
+   "reasons": [
+    "Каналов в нише 45, лимит 30",
+    "Есть канал с 2 780 000 подписчиков"
+   ],
+   "notes": [],
+   "score": 823,
+   "competitors": [
+    {
+     "id": "UCpes6DXY4XCSA8s9Q1G9ocg",
+     "title": "Jules",
+     "subs": 1210000,
+     "age_days": 2193,
+     "videos": 1,
+     "best_views": 2200022,
+     "best_title": "Eine Zeitreise ins Mittelalter",
+     "best_id": "9Ud8owb1s7U"
+    },
+    {
+     "id": "UCOnyot4cXF5C7OmNXL_kbeA",
+     "title": "Flavio von Witzleben",
+     "subs": 202000,
+     "age_days": 6671,
+     "videos": 1,
+     "best_views": 1024463,
+     "best_title": "Römer, Griechen, Mittelalter: So wurde unsere Geschichte gefälscht! // Dr. Gerd Reuther",
+     "best_id": "GpJMivKkXsg"
+    },
+    {
+     "id": "UCwntXLXQCWXnTFHXS4dTfxQ",
+     "title": "fidel",
+     "subs": 83400,
+     "age_days": 972,
+     "videos": 1,
+     "best_views": 631834,
+     "best_title": "Mittelalter in einer Nussschale",
+     "best_id": "rymEnPLcHVk"
+    },
+    {
+     "id": "UCUISyHN1WROY_CQbamH3ooA",
+     "title": "Toms Zeitreisen",
+     "subs": 48800,
+     "age_days": 311,
+     "videos": 1,
+     "best_views": 393273,
+     "best_title": "Ein Tag als Bauer im Jahr 1250: So hart war das Leben wirklich",
+     "best_id": "kxS5V4jNMts"
+    },
+    {
+     "id": "UC7FeuS5wwfSR9IwOPkBV7SQ",
+     "title": "ZDFinfo Dokus & Reportagen",
+     "subs": 808000,
+     "age_days": 3482,
+     "videos": 1,
+     "best_views": 377492,
+     "best_title": "Blut und Macht im antiken Griechenland: Die dunkle Vergangenheit Europas | ZDFinfo Doku",
+     "best_id": "0koGHc9dHbo"
+    },
+    {
+     "id": "UCLLibJTCy3sXjHLVaDimnpQ",
+     "title": "ARTEde",
+     "subs": 2780000,
+     "age_days": 7154,
+     "videos": 1,
+     "best_views": 324897,
+     "best_title": "Franz von Assisi - Der Grenzgänger | Doku HD | ARTE",
+     "best_id": "scufuDUxxsM"
+    },
+    {
+     "id": "UCAFs47z0yMUMLainUx8IrLA",
+     "title": "Jenseits der Zeit",
+     "subs": 8110,
+     "age_days": 212,
+     "videos": 1,
+     "best_views": 319544,
+     "best_title": "VATIKAN: GEHEIMNISSE des VERSCHLOSSENSTEN Staates der ERDE.",
+     "best_id": "7zO1CzQHQ7E"
+    },
+    {
+     "id": "UCKXKDeiTyVRBgzrh_HFUeqg",
+     "title": "Zeitspringer",
+     "subs": 38700,
+     "age_days": 239,
+     "videos": 2,
+     "best_views": 179219,
+     "best_title": "Zeitreise auf eine mittelalterliche Burg: So hart war der Alltag wirklich",
+     "best_id": "0Vg5veNM3HE"
+    }
+   ]
+  },
+  {
    "channel_id": "UCMRkKupFWkvIH9Qda_nWWSw",
    "channel_title": "Last Toybox",
    "channel_created": "2026-09-11",
@@ -2511,6 +2640,135 @@
      "best_views": 2827147,
      "best_title": "Ragalor ft. Laga - THE STORM INSIDE 🔥| Epic Viking Rap | Viking Song | Viking Duet🔥",
      "best_id": "Ghy6Js17IA0"
+    }
+   ]
+  },
+  {
+   "channel_id": "UCZaKHMJae52j5RXPIoAnZ_A",
+   "channel_title": "Too Big To Jail ",
+   "channel_created": "2026-11-06",
+   "channel_age_days": 27,
+   "subs": 815,
+   "found_at": "2026-12-04T01:01:02Z",
+   "validated_at": "2026-12-04T01:01:24Z",
+   "niche": "SBF’s Secret Bank Account: The Real Story of The Altruists",
+   "path": [],
+   "queries": [
+    "too big to jail",
+    "financial crime documentary",
+    "got altruists bank"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "CHfU9kJRgmI",
+    "title": "SBF’s Secret Bank Account: The Real Story of The Altruists",
+    "views": 81786
+   },
+   "ratio": 100.4,
+   "channel_stats": {
+    "videos": 10,
+    "median_views": 678,
+    "hits": 1
+   },
+   "market": {
+    "n_videos": 54,
+    "n_channels": 44,
+    "max_subs": 9640000,
+    "median_subs": 1265,
+    "big_channels": 11,
+    "top_views": 1060552,
+    "demand_videos": 15,
+    "demand_channels": 14,
+    "young_hits": 1
+   },
+   "status": "fail",
+   "reasons": [
+    "Каналов в нише 44, лимит 30",
+    "Есть канал с 9 640 000 подписчиков"
+   ],
+   "notes": [],
+   "score": 649,
+   "competitors": [
+    {
+     "id": "UCGPQI07vvkGN0mi4HYZnwJg",
+     "title": "AllAboutCrime",
+     "subs": 37400,
+     "age_days": 428,
+     "videos": 1,
+     "best_views": 1060552,
+     "best_title": "Woman Convicted of Stealing $1,000,000 Does It Again at Her New Job",
+     "best_id": "KZyQ8N3hHSQ"
+    },
+    {
+     "id": "UCFkFUrV28yy4kpg9b6LNhuQ",
+     "title": "True Crime Central",
+     "subs": 1460000,
+     "age_days": 4165,
+     "videos": 1,
+     "best_views": 942735,
+     "best_title": "How this seemingly timid accountant STOLE $45 Million and almost got away with it",
+     "best_id": "E92DjZAVUjg"
+    },
+    {
+     "id": "UC8p1vwvWtl6T73JiExfWs1g",
+     "title": "CBS News",
+     "subs": 7140000,
+     "age_days": 7372,
+     "videos": 1,
+     "best_views": 527862,
+     "best_title": "True-crime investigations involving con artists | 48 Hours Full Episodes",
+     "best_id": "quKQOwW6LJ4"
+    },
+    {
+     "id": "UCAXFey2-9XBz0WZWcURKDcQ",
+     "title": "Crime & Justice",
+     "subs": 142000,
+     "age_days": 1262,
+     "videos": 1,
+     "best_views": 483914,
+     "best_title": "Fake Banker Stole Millions Through Romance Scam | King Con: The Life and Crimes of Hamish McLaren",
+     "best_id": "48Lc3uIxiEw"
+    },
+    {
+     "id": "UC_0r3EheCnp-wVvndYDGviQ",
+     "title": "Banijay Crime - Crime Documentary",
+     "subs": 1030000,
+     "age_days": 3159,
+     "videos": 1,
+     "best_views": 375868,
+     "best_title": "The DEA Sting That Captured a Global Crime Kingpin | The Invisibles",
+     "best_id": "BE-Cbt2jyVo"
+    },
+    {
+     "id": "UCHJuQZuzapBh-CuhRYxIZrg",
+     "title": "Insider",
+     "subs": 9640000,
+     "age_days": 4087,
+     "videos": 2,
+     "best_views": 353835,
+     "best_title": "How Bank Fraud Actually Works | How Crime Works | Insider",
+     "best_id": "_OBlkB9JXME"
+    },
+    {
+     "id": "UCoUxsWakJucWg46KW5RsvPw",
+     "title": "Financial Times",
+     "subs": 1480000,
+     "age_days": 6461,
+     "videos": 1,
+     "best_views": 338760,
+     "best_title": "Scammers, spies and triads: inside cyber-crime’s $15tn global empire | FT Film",
+     "best_id": "a9cugMoM89w"
+    },
+    {
+     "id": "UCU4BHh9Dwfd7-I_xTZ5037Q",
+     "title": "FilmRise True Crime",
+     "subs": 1620000,
+     "age_days": 4541,
+     "videos": 1,
+     "best_views": 182063,
+     "best_title": "The Ponzi Plot | Fatal Fraud",
+     "best_id": "7ULDmm_UtWU"
     }
    ]
   },
@@ -15319,6 +15577,136 @@
      "best_views": 1074918,
      "best_title": "Disturbing Mysteries STILL Unsolved Today",
      "best_id": "b-0UOTPsuD8"
+    }
+   ]
+  },
+  {
+   "channel_id": "UC1amMrfXjUfwfNLaWC4KTsg",
+   "channel_title": "The Hidden Why",
+   "channel_created": "2026-10-09",
+   "channel_age_days": 55,
+   "subs": 5260,
+   "found_at": "2026-12-04T01:00:27Z",
+   "validated_at": "2026-12-04T01:01:33Z",
+   "niche": "What If You Woke Up 20,000 Years Ago?",
+   "path": [],
+   "queries": [
+    "the hidden why",
+    "history documentary",
+    "woke years ago"
+   ],
+   "sub_queries": [],
+   "llm": false,
+   "best_video": {
+    "id": "sYpqGX5nzPA",
+    "title": "What If You Woke Up in the Viking Age?",
+    "views": 59877
+   },
+   "ratio": 11.4,
+   "channel_stats": {
+    "videos": 12,
+    "median_views": 13814,
+    "hits": 4
+   },
+   "market": {
+    "n_videos": 89,
+    "n_channels": 71,
+    "max_subs": 26600000,
+    "median_subs": 114000,
+    "big_channels": 37,
+    "top_views": 3260790,
+    "demand_videos": 76,
+    "demand_channels": 58,
+    "young_hits": 6
+   },
+   "status": "fail",
+   "reasons": [
+    "Каналов в нише 71, лимит 30",
+    "Есть канал с 26 600 000 подписчиков",
+    "Медиана подписчиков 114 000 выше лимита"
+   ],
+   "notes": [],
+   "score": 7,
+   "competitors": [
+    {
+     "id": "UCq6OAftTQOuUBRdtUDq5SUA",
+     "title": "PBS Documentaries",
+     "subs": 458000,
+     "age_days": 5384,
+     "videos": 1,
+     "best_views": 3260790,
+     "best_title": "The Real History of Africa They Never Taught You | Full Documentary | Africa's Great Civilizations",
+     "best_id": "2XS7s9S6q8Q"
+    },
+    {
+     "id": "UCZEPItn2Nb62Zso5eohHAAA",
+     "title": "BBC Timestamp",
+     "subs": 969000,
+     "age_days": 3109,
+     "videos": 1,
+     "best_views": 3116037,
+     "best_title": "Debunking the biggest myths history made you believe | BBC Timestamp",
+     "best_id": "f8R_bMndsAs"
+    },
+    {
+     "id": "UC-QTh5HFiw28MwFrmFrRjzA",
+     "title": "Beginning To Now",
+     "subs": 341000,
+     "age_days": 2123,
+     "videos": 2,
+     "best_views": 2214509,
+     "best_title": "The ENTIRE History of The World (NO AI) | 4K Documentary",
+     "best_id": "zohg5rx5ptU"
+    },
+    {
+     "id": "UC1amMrfXjUfwfNLaWC4KTsg",
+     "title": "The Hidden Why",
+     "subs": 5260,
+     "age_days": 55,
+     "videos": 1,
+     "best_views": 2091486,
+     "best_title": "What If You Woke Up 20,000 Years Ago?",
+     "best_id": "myAGmeMR_vQ"
+    },
+    {
+     "id": "UCr5qeBG9g7bGtMGyHG2GzbQ",
+     "title": "Absolute History",
+     "subs": 3700000,
+     "age_days": 2862,
+     "videos": 1,
+     "best_views": 1726986,
+     "best_title": "Uncensored Footage Of The Brutal Reality Of WWII In The Pacific",
+     "best_id": "qTu16zXbKp4"
+    },
+    {
+     "id": "UC4a9LfdavRlVMaSSWFdIciA",
+     "title": "RobWords",
+     "subs": 1030000,
+     "age_days": 2360,
+     "videos": 1,
+     "best_views": 1674666,
+     "best_title": "The hidden logic behind #, @, & and §",
+     "best_id": "cSsyG2pE-GY"
+    },
+    {
+     "id": "UCnFpzNNl2WYYJrMbdgxlf4w",
+     "title": "Wonderbot",
+     "subs": 1630000,
+     "age_days": 3321,
+     "videos": 1,
+     "best_views": 1390840,
+     "best_title": "Firefighter Woke Up After 10 Years and Asked One Question That Left Everyone in Tears",
+     "best_id": "_FeGNzqMcJE"
+    },
+    {
+     "id": "UChDexmcQfMhynTrnSsXC6_Q",
+     "title": "Five By Nine",
+     "subs": 242000,
+     "age_days": 490,
+     "videos": 1,
+     "best_views": 1157757,
+     "best_title": "this hidden psychological trick makes any home feel perfect",
+     "best_id": "HYrPGRXR-3E"
     }
    ]
   },
